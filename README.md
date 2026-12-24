@@ -1,16 +1,31 @@
-## Hi there 👋
+# Morning, I'm CleverThunder88
 
-<!--
-**CleverThunder88/CleverThunder88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer who is never far from vinyl records
 
-Here are some ideas to get you started:
+I'm a database engineer. Learning by breaking. Writing from Abu Dhabi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Beyond code
+
+- Big on robotics
+- Trying to keep the plants alive
+
+## Toolbox
+
+- Bash
+- Swift
+- C & Linux
+- TypeScript, React & Node.js
+- PHP
+- Java
+
+## Currently
+
+- 📍 Around Abu Dhabi
+- 🧪 Exploring type systems
+
+## About me
+
+- 💬 Ask me about APIs
+- 🌱 Learning Serbian and Finnish
+
+_Have a good one!_
